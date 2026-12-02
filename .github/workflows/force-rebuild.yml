@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   force-rebuild:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     env:
       GH_TOKEN: ${{ secrets.SCHUTZBOT_GITHUB_ACCESS_TOKEN }}
     steps:
